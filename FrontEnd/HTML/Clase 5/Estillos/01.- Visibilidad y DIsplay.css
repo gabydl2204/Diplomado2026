@@ -1,0 +1,39 @@
+.celeste{
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+}
+
+.gris{
+    background-color: #808080;
+    width: 150px;
+    height: 150px;
+}
+
+.morado{
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+}
+
+.no-visualizar{
+    display: none;
+}
+
+.visualizar-en-linea{
+ /* d:i */
+ display: inline;
+ /* Los elementos se muestran en la misma linea (respetando el flujo) y no se aceptan las propiedades width, heigh ni márgenes verticales */
+}
+
+.visualizar-en-bloque{
+    /* d:b */
+    display: block;
+    /* Los elementos se muestran en líneas independientes y se aceptan las propiedades width, height y márgenes verticales. */
+}
+
+.visualizar-en-linea-bloque{
+    /* d:ib */
+    display: inline-block;
+    /* Los elementos se muestran en la misma línea (respetando el flujo) y se aceptan las propiedades width, heigth y márgenes verticales. */
+}

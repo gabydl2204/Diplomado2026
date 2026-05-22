@@ -1,0 +1,43 @@
+
+.cabecera{
+    background-color: greenyellow;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding-top: 40px;
+    height: 100px;
+}
+
+.imagen{
+    background-color: deeppink;
+    padding-top: 30px;
+    text-align: center;
+    height: 500px;
+}
+
+.noticia{
+    background: rebeccapurple;
+}
+
+
+.caja{
+    background-color: #739ef2;
+    padding-top: 30px;
+    text-align: center;
+    height: 150px;
+}
+
+.testimonio{
+    /* bg#739ef2+mt20+h150 */
+    background: #739ef2;
+    margin-top: 30px;
+    height: 150px;
+}
+.col-2{
+    /* bg#000+c#FFF+bd3-s-gray+ta:c */
+    background: #000;
+    color: #fff;
+    border: 3px solid gray;
+    text-align: center;
+}
+
+
