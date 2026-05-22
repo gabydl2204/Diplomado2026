@@ -1,0 +1,37 @@
+.celeste{
+    position: relative;
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+}
+
+.morado{
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+    z-index: 2;
+}
+
+.gris{
+    background: #808080;;
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+}
+
+.contenedor{
+    height:2000px;
+}
+
+.posicionamiento{
+    position: fixed;
+    top: 50px;
+    /* Esta propiedad define cómo posicionar al elemento seleccionado en el documento
+    Valores:
+    static: El elemento tiene una posición estática de acuerdo con el flujo normal de la página, casi nunca se usa.
+    relative: El elemento está posicionado relativamente a su posición original y su posicionamiento no afecta la posición de los demás elementos.
+    absolute: El elemento es sacado del flujo normal de la página y el CSS no crea un espacio especial para acomodarlo. Más bien flota por el documento, en el espacio de la ventana de la navegación.
+    Fixed: Otorga posicionamiento fijo al elemento y su posicionamiento adecta la posicion de los démas elementos, su posicionamiento se debe configurar en base a la ventana de navegación  */
+}
